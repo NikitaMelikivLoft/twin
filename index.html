@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TourTwin AI — цифровой двойник туристических потоков</title>
+  <meta name="description" content="Цифровой двойник и ИИ-навигация для городов, парков, музеев и туристических кластеров." />
+  
+  <!-- Подключаем CSS -->
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a href="#home" class="logo">TourTwin AI</a>
+
+      <button class="burger" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="menu">
+        <a href="#about">О проекте</a>
+        <a href="#audience">Для кого</a>
+        <a href="#ecology">Экология</a>
+        <a href="#advantages">Преимущества</a>
+        <a href="#work">Как работает</a>
+        <a href="#pricing">Тарифы</a>
+        <a href="#team">Команда</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content fade-in">
+          <div class="label">GreenTech & AI Solutions</div>
+          <div class="overline">T O U R / T W I N / A I</div>
+          <h1>ЦИФРОВОЙ ДВОЙНИК<br>туристических потоков</h1>
+          <p>
+            ИИ-сервис для городов, парков и туристических территорий:
+            прогнозируем перегрузки, распределяем посетителей по маршрутам
+            и помогаем принимать решения на основе данных.
+          </p>
+          <a href="#about" class="btn">Узнать подробнее</a>
+        </div>
+
+        <div class="hero-card fade-in delay-1">
+          <div class="map">
+            <div class="route"></div>
+            <span class="pin pin-1"></span>
+            <span class="pin pin-2"></span>
+            <span class="pin pin-3"></span>
+            <span class="heat heat-1"></span>
+            <span class="heat heat-2"></span>
+          </div>
+          <div class="mini-panel">
+            <b>AI-прогноз</b>
+            <span>модель заранее видит очереди, скопления и «узкие места»</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="fade-in">О проекте</h2>
+        <p class="section-text fade-in">
+          TourTwin AI — это услуга по созданию цифровых двойников туристических территорий.
+          Мы строим виртуальную модель маршрутов, добавляем профили посетителей и проверяем
+          сценарии посещаемости: будний день, выходные, праздник, фестиваль или высокий сезон.
+        </p>
+
+        <div class="two-columns">
+          <article class="info-card fade-in">
+            <h3>Проблема</h3>
+            <p>
+              Туристы часто движутся к одним и тем же объектам. Возникают очереди,
+              перегрузка троп и улиц, износ инфраструктуры, падение комфорта и риск
+              деградации природной или исторической среды.
+            </p>
+          </article>
+
+          <article class="info-card accent fade-in delay-1">
+            <h3>Решение</h3>
+            <p>
+              Цифровой двойник показывает, где появятся «бутылочные горлышки»,
+              а ИИ-навигация предлагает туристам альтернативные маршруты через сайт,
+              приложение или Telegram-бот.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="section audience-section" id="audience">
+      <div class="container">
+        <h2 class="fade-in">Для кого мы это делаем</h2>
+        <p class="section-text fade-in">
+          TourTwin AI подходит организациям, которые управляют туристическими территориями,
+          отвечают за комфорт посетителей, экологическую безопасность и развитие инфраструктуры.
+        </p>
+
+        <div class="audience-grid">
+          <article class="audience-card fade-in">
+            <div class="audience-icon">🏛️</div>
+            <h3>Администрации городов</h3>
+            <p>
+              Для управления туристическими потоками в исторических центрах, на площадях,
+              набережных и популярных городских маршрутах.
+            </p>
+          </article>
+
+          <article class="audience-card fade-in delay-1">
+            <div class="audience-icon">🌲</div>
+            <h3>Парки и ООПТ</h3>
+            <p>
+              Для защиты троп, почвы, редких природных зон и контроля антропогенной нагрузки
+              без полного ограничения доступа туристов.
+            </p>
+          </article>
+
+          <article class="audience-card fade-in delay-2">
+            <div class="audience-icon">🏰</div>
+            <h3>Музеи и объекты наследия</h3>
+            <p>
+              Для распределения посетителей по залам, входным зонам, экскурсионным маршрутам
+              и историческим объектам.
+            </p>
+          </article>
+
+          <article class="audience-card fade-in">
+            <div class="audience-icon">🧭</div>
+            <h3>Туристические кластеры</h3>
+            <p>
+              Для комплексного развития маршрутов, сервисных зон, точек притяжения
+              и инвестиционного планирования.
+            </p>
+          </article>
+
+          <article class="audience-card fade-in delay-1">
+            <div class="audience-icon">💼</div>
+            <h3>Инвесторы и девелоперы</h3>
+            <p>
+              Для проверки гипотез до вложений: где строить площадки, парковки,
+              кафе, навигацию и новые маршруты.
+            </p>
+          </article>
+
+          <article class="audience-card fade-in delay-2">
+            <div class="audience-icon">🎟️</div>
+            <h3>Туроператоры</h3>
+            <p>
+              Для планирования групповых маршрутов, снижения очередей и создания
+              более комфортного туристического опыта.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section eco-section" id="ecology">
+      <div class="container split">
+        <div class="fade-in">
+          <div class="label eco-label">Защита природы</div>
+          <h2>Экология и устойчивый туризм</h2>
+          <p class="section-text" style="font-size: 18px; margin-bottom: 20px;">
+            Массовый туризм часто наносит непоправимый урон хрупким экосистемам. Вытаптывание почвы, нарушение спокойствия животных и скопление мусора на популярных тропах — прямое следствие неконтролируемых турпотоков.
+          </p>
+          <p class="section-text" style="font-size: 18px;">
+            TourTwin AI распределяет нагрузку так, чтобы природа успевала восстанавливаться. Алгоритмы рассчитывают рекреационную емкость каждого участка и автоматически направляют потоки в обход уязвимых зон в периоды гнездования птиц или цветения редких растений.
+          </p>
+          <ul class="eco-list">
+            <li>Снижение антропогенной нагрузки на 30-40%</li>
+            <li>Защита редких видов флоры и фауны от шумового загрязнения</li>
+            <li>Стимулирование осознанного и экологичного туризма</li>
+          </ul>
+        </div>
+
+        <div class="eco-image-container fade-in delay-1">
+          <div class="leaf-shape"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section green-section" id="advantages">
+      <div class="container">
+        <h2 class="fade-in">Почему цифровой двойник меняет туризм</h2>
+
+        <div class="cards">
+          <article class="card fade-in">
+            <div class="icon">01</div>
+            <h3>Прогноз вместо реакции</h3>
+            <p>Система показывает перегрузки заранее, до появления очередей и жалоб посетителей.</p>
+          </article>
+
+          <article class="card fade-in delay-1">
+            <div class="icon">02</div>
+            <h3>Умное распределение</h3>
+            <p>ИИ предлагает туристам маршруты с учётом интересов, времени и загруженности.</p>
+          </article>
+
+          <article class="card fade-in delay-2">
+            <div class="icon">03</div>
+            <h3>Защита среды</h3>
+            <p>Модель помогает снизить нагрузку на тропы, почву, исторические здания и природные зоны.</p>
+          </article>
+
+          <article class="card fade-in delay-3">
+            <div class="icon">04</div>
+            <h3>Обоснование инвестиций</h3>
+            <p>Администрация видит, где нужны новые площадки, навигация, сервисы или ограничения.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="work">
+      <div class="container">
+        <h2 class="fade-in">Как работает TourTwin AI</h2>
+
+        <div class="steps">
+          <div class="step fade-in">
+            <span>1</span>
+            <h3>Анализ территории</h3>
+            <p>Изучаем входные зоны, маршруты, точки притяжения, сервисы и проблемные участки.</p>
+          </div>
+
+          <div class="step fade-in delay-1">
+            <span>2</span>
+            <h3>Цифровая основа</h3>
+            <p>Создаём карту троп, улиц, площадок, барьеров, смотровых точек и объектов интереса.</p>
+          </div>
+
+          <div class="step fade-in delay-2">
+            <span>3</span>
+            <h3>Профили туристов</h3>
+            <p>Моделируем экскурсионные группы, самостоятельных туристов, семьи и однодневных гостей.</p>
+          </div>
+
+          <div class="step fade-in">
+            <span>4</span>
+            <h3>Сценарии посещаемости</h3>
+            <p>Проверяем, как территория работает в будни, выходные, праздники и высокий сезон.</p>
+          </div>
+
+          <div class="step fade-in delay-1">
+            <span>5</span>
+            <h3>Рекомендации</h3>
+            <p>Показываем, где нужны новые маршруты, слоты, расширения или сервисные зоны.</p>
+          </div>
+
+          <div class="step fade-in delay-2">
+            <span>6</span>
+            <h3>ИИ-навигация</h3>
+            <p>Подключаем Telegram-бот или веб-интерфейс для оптимального ведения туриста.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- КЕЙС ПО МАРШРУТУ НА ВУЛКАН -->
+    <section class="section dark-section">
+      <div class="container split">
+        <div class="fade-in">
+          <h2>Кейс: Моделирование маршрута на вулкан</h2>
+          
+          <p class="fade-in delay-1" style="margin-bottom: 24px;">
+            В результате внедрения цифрового двойника значительно снижается экологическая нагрузка на уязвимую экосистему, повышается безопасность и комфорт туристов. Кроме того, инструмент предоставляет четкое экономическое обоснование для инвестиций в развитие инфраструктуры: парковки, смотровые площадки и навигацию.
+          </p>
+
+        </div>
+
+        <div class="case-image-wrapper fade-in delay-2">
+          <img src="./map.png" alt="Тепловая карта туристического потока" class="case-image">
+        </div>
+      </div>
+    </section>
+    <!-- КОНЕЦ КЕЙСА -->
+
+    <section class="section" id="pricing">
+      <div class="container">
+        <h2 class="fade-in">Наши услуги</h2>
+
+        <div class="pricing">
+          <article class="price-card fade-in">
+            <h3>Аналитика территории</h3>
+            <div class="price">от 350 000 ₽</div>
+            <ul>
+              <li>Аудит маршрутов и точек притяжения</li>
+              <li>Карта рисков и перегрузок</li>
+              <li>Базовые рекомендации</li>
+            </ul>
+          </article>
+
+          <article class="price-card main fade-in delay-1">
+            <h3>Цифровой двойник</h3>
+            <div class="price">от 1,2 млн ₽</div>
+            <ul>
+              <li>Виртуальная модель территории</li>
+              <li>Сценарии посещаемости</li>
+              <li>Тепловые карты и KPI</li>
+            </ul>
+          </article>
+
+          <article class="price-card fade-in delay-2">
+            <h3>Двойник + ИИ-навигация</h3>
+            <div class="price">от 2,5 млн ₽</div>
+            <ul>
+              <li>Telegram-бот или веб-интерфейс</li>
+              <li>Персональные маршруты</li>
+              <li>Дашборд для администрации</li>
+            </ul>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section stack">
+      <div class="container">
+        <h2 class="fade-in">Стек инструментов</h2>
+        <div class="tools fade-in delay-1">
+          <span>AnyLogic</span>
+          <span>GIS</span>
+          <span>Python</span>
+          <span>AI-модели</span>
+          <span>Telegram Bot</span>
+          <span>Web Dashboard</span>
+          <span>Figma</span>
+          <span>GitHub Pages</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="team">
+      <div class="container">
+        <h2 class="fade-in">Команда</h2>
+
+        <div class="team">
+          <article class="member fade-in">
+            <h3>Генеральный директор</h3>
+            <p class="team-name">Иванов Сергей</p>
+            <span>Email: ceo@tourtwin.ai</span>
+          </article>
+
+          <article class="member fade-in delay-1">
+            <h3>Руководитель продукта</h3>
+            <p class="team-name">Титотова Софья</p>
+            <span>Email: product@tourtwin.ai</span>
+          </article>
+
+          <article class="member fade-in delay-2">
+            <h3>Эколог-аналитик</h3>
+            <p class="team-name">Боривская Ульяна</p>
+            <span>Email: ecology@tourtwin.ai</span>
+          </article>
+
+          <article class="member fade-in">
+            <h3>Аналитик территории</h3>
+            <p class="team-name">Гуренкова Милана</p>
+            <span>Email: analytics@tourtwin.ai</span>
+          </article>
+
+          <article class="member fade-in delay-1">
+            <h3>Специалист по моделированию</h3>
+            <p class="team-name">Визорный Андрей</p>
+            <span>Email: model@tourtwin.ai</span>
+          </article>
+
+          <article class="member fade-in delay-2">
+            <h3>UX / AI-разработчик</h3>
+            <p class="team-name">Мельников Никита</p>
+            <span>Email: uxai@tourtwin.ai</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact">
+      <div class="container">
+        <div class="contact-box fade-in">
+          <h2>Хотите узнать, где территория теряет комфорт и прибыль?</h2>
+          <p>
+            Оставьте заявку — мы проведём первичный разбор маршрутов
+            и предложим формат цифрового двойника под вашу территорию.
+          </p>
+
+          <form>
+            <input type="text" placeholder="Ваше имя" />
+            <input type="text" placeholder="Телефон или Telegram" />
+            <button type="button">Оставить заявку</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer">
+      <p>© 2026 TourTwin AI. Технологии для умного и экологичного туризма.</p>
+      <p>Цифровой двойник туристических потоков</p>
+    </div>
+  </footer>
+
+  <!-- Подключаем JS -->
+  <script src="./script.js"></script>
+</body>
+</html>
